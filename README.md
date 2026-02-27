@@ -5,8 +5,10 @@ Python Programm oder .exe starten
 - Beim Ersten aufrufen der Webseite muss im Pop-Up Fenster die IP-Adresse des Brokers eingegeben werden
 - Nach dem schließen und wieder öffnen ist alles zurück gesetzt
 
+
 Ansicht der eingestellten Graphen
 ![Ansicht](Bilder/Ansicht.png)
+
 
 Hinzufügen eines neuen Graphen, mehrfachauswahl ist möglich
 ![Ansicht](Bilder/Hinzufügen.png)
